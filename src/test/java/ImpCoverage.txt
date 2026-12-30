@@ -1,0 +1,6 @@
+page.getByRole(AriaRole.BUTTON).count();
+assertThat(page.getByTitle("Issues count")).hasText("25 issues");
+
+playwright.selectors().setTestIdAttribute("data-pw"); - configure the attribute to use locator getByTestId
+
+Playwright supports CSS and XPath selectors, and auto-detects them if you omit css= or xpath= prefix.
